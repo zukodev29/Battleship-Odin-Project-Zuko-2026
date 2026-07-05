@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+html, body{
+    max-height: 100%;
+    overflow-x: hidden;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/*
+  2. Remove default margin
+*/
+* {
+  margin: 0;
+}
+/*
+  3. Allow percentage-based heights in the application
+*/
+html, body {
+  height: 100%;
+}
+/*
+  Typographic tweaks!
+  4. Add accessible line-height
+  5. Improve text rendering
+*/
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+/*
+  6. Improve media defaults
+*/
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+/*
+  7. Remove built-in form typography styles
+*/
+input, button, textarea, select {
+  font: inherit;
+}
+/*
+  8. Avoid text overflows
+*/
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+/*
+  9. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+/*CSS reset code*/
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-container{
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 10px;
+}
+
+.status{
+    font-size: 1.1rem;
+    font-weight: bold;
+    min-height: 1.5em;
+    margin-bottom: 15px;
+}
+
+#randomize-btn{
+    padding: 8px 16px;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    cursor: pointer;
+    border: 1px solid #333;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+#randomize-btn:hover{
+    background-color: #eee;
+}
+
+#randomize-btn:disabled{
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.boards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.board-section h2{
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(10, 30px);
+    border: 2px solid #333;
+}
+
+.cell{
+    width: 30px;
+    height: 30px;
+    border: 1px solid #999;
+    background-color: #cfe8fc;
+}
+
+#computer-board .cell{
+    cursor: pointer;
+}
+
+#computer-board .cell:hover{
+    background-color: #b6dafb;
+}
+
+.cell.has-ship{
+    background-color: #7d8b99;
+}
+
+.cell.hit{
+    background-color: #d9534f;
+}
+
+.cell.miss{
+   background-color: #ffffff;
+}
